@@ -54,7 +54,7 @@
     "lint:fix": "eslint . --fix"
   },
   "dependencies": {
-    "@sentry/nextjs": "^8.33.1",
+    "@sentry/nextjs": "^10.32.1",
     "@sentry/types": "^8.33.1"
   },
   "devDependencies": {
