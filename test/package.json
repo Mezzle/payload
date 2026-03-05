@@ -29,7 +29,7 @@
     "@miniflare/shared": "2.14.4",
     "@modelcontextprotocol/sdk": "^1.17.2",
     "@next/env": "15.4.7",
-    "@opennextjs/cloudflare": "1.9.2",
+    "@opennextjs/cloudflare": "1.17.1",
     "@payloadcms/admin-bar": "workspace:*",
     "@payloadcms/db-d1-sqlite": "workspace:*",
     "@payloadcms/db-mongodb": "workspace:*",
